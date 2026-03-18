@@ -1,0 +1,20 @@
+{
+  "name": "Iliadbox Remote",
+  "short_name": "Iliadbox",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d32f2f",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192/d32f2f/ffffff?text=ILIAD",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512/d32f2f/ffffff?text=ILIAD",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
